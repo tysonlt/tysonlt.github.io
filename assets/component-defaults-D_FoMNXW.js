@@ -1,0 +1,1 @@
+import{b as e}from"./index-3fevySbJ.js";import{Q as o,n as t}from"./index-8Hx-ygJQ.js";const a=e(()=>{o.props.filled={type:Boolean,default:!0},t.props.filled={type:Boolean,default:!0}});export{a as default};
